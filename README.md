@@ -1,10 +1,5 @@
-## Hi, I'm Liubarets Eduard 👋
+# Hi, I'm Liubarets Eduard 👋
 🚀I'm making my way in **embedded & electrical engineering📻**.
-
-<p align="center">
-  <img height="50%" width="auto" src="https://github-readme-stats.vercel.app/api?username=edlyubarets&show_icons=true&count_private=true&theme=github_dark&hide_border=true&hide=issues,contribs&bg_color=00000000">
-  <img height="50%" width="auto" src="https://github-readme-stats.vercel.app/api/top-langs/?username=edlyubarets&layout=compact&hide_border=true&theme=github_dark&bg_color=00000000&langs_count=6&hide=jupyter%20notebook,tex,css,php">
-</p>
 
 ---
 ### 🔬About me
@@ -15,21 +10,19 @@ Because I've always believed that `thinking outside the box` is the most useful 
 In my opinion `interest` and `desire to create` are keys to success, so I use them as force to move on.
 
 - I'm currently focused on working with micrcontrollers platforms such as **STM32**.
-- I chose that line of work because it gives you freedom in developing devices from scratch.
+- I chose that line of work because it gives you freedom in developing complete devices.
 ---
 ### 🛠️Tech & Tools
 **Languages:**
-  - `C`, `Verilog`(basic), `Python`(basic)
+  - `C`, `Python`
 
 **Development environment:**
-  - `STM32CubeIDE`, `ArduinoIDE`
-  - `Visual Studio`, `VS Code`, `PythonIDLE`
-  - `SolidWorks`, `AutoCad`
-  - `Quartus`, `DipTrace`, `EasyEDA`
-  - `Git`, `Ultimaker Cura`
+  - `STM32CubeIDE`, `VS Code`
+  - `CiCad`, `LTspice`, `KiCad`, `Proteus`, `PulseView`
+  - `SolidWorks`, `Ultimaker Cura`
 
 **Practice:**
-- `Digital schematics`, `Soldering`
+- `PCB development`, `Soldering`
 - `3D modeling`, `3D printing`
 
 >I have confident soldering skills & expirience with SMD and DIP components installation
@@ -50,4 +43,4 @@ In my opinion `interest` and `desire to create` are keys to success, so I use th
 ---
 ### ☎️Contacts
 - 📧`ed.lyubarets@gmail.com`
-- 📲`https://t.me/Ed_Lyubarets`
+
