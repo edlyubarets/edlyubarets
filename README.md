@@ -18,7 +18,7 @@ In my opinion `interest` and `desire to create` are keys to success, so I use th
 
 **Development environment:**
   - `STM32CubeIDE`, `VS Code`
-  - `CiCad`, `LTspice`, `KiCad`, `Proteus`, `PulseView`
+  - `LTspice`, `KiCad`, `Proteus`, `PulseView`
   - `SolidWorks`, `Ultimaker Cura`
 
 **Practice:**
